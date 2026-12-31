@@ -1,7 +1,6 @@
 <p>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-phone.svg">
-    <source media="(max-width: 600px)" srcset="./assets/hero-light-phone.svg">
+    <source media="(max-width: 600px)" srcset="./assets/hero-dark-phone.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
     <img src="./assets/hero-light.svg" width="100%" alt="Paulo Emmanuel, Senior Software Engineer. I ship software, and make AI understand your business.">
   </picture>
@@ -31,8 +30,7 @@ I am a senior software engineer from Brazil. I take web products from the first 
 <p>
 <a href="https://github.com/pauloemmanuel/local-tutor">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/local-tutor-dark-phone.svg">
-    <source media="(max-width: 600px)" srcset="./assets/local-tutor-light-phone.svg">
+    <source media="(max-width: 600px)" srcset="./assets/local-tutor-dark-phone.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/local-tutor-dark.svg">
     <img src="./assets/local-tutor-light.svg" width="100%" alt="Local Tutor: speak English for work, with a tutor that never leaves your Mac. The student says: It depends of the client. The app corrects it to: depends on. The tutor answers: And what does the client need first?">
   </picture>
