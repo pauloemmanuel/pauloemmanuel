@@ -1,65 +1,57 @@
-## ✨ Hello! I’m Paulo Emmanuel, a passionate full-stack developer ✨
+<p>
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-phone.svg">
+    <source media="(max-width: 600px)" srcset="./assets/hero-light-phone.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <img src="./assets/hero-light.svg" width="100%" alt="Paulo Emmanuel, Senior Software Engineer. I ship software, and make AI understand your business.">
+  </picture>
+</p>
 
-<div align="center">
-  
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4CAF50,100:2196F3&height=200&section=header&text=Paulo%20Emmanuel&fontSize=40&fontColor=ffffff"/>
-  
-  <h3>🚀 Technologies I work with</h3>
-  
-  <div style="display: inline_block">
-    <img align="center" alt="JavaScript" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
-    <img align="center" alt="Vue.js" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg">
-    <img align="center" alt="React" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
-    <img align="center" alt="HTML5" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
-    <img align="center" alt="CSS3" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
-    <img align="center" alt="PHP" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg">
-    <img align="center" alt="Laravel" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg">
-    <img align="center" alt="Node.js" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
-    <img align="center" alt="PostgreSQL" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
-  </div>
-  
-</div>
+I am a senior software engineer from Brazil. I take web products from the first commit to production, and I build the harness that keeps AI agents reliable once they get there.
 
----
+**[LinkedIn](https://www.linkedin.com/in/devpauloemmanuel/)** &nbsp;·&nbsp; **[Email](mailto:pauloemmanuelferreira@gmail.com)** &nbsp;·&nbsp; **[Local Tutor](https://github.com/pauloemmanuel/local-tutor)**
 
-### 🌎 About Me
+<table>
+  <tr>
+    <td width="56"><img src="./assets/build.svg" width="56" alt=""></td>
+    <td><strong>Build</strong><br>Full-stack products: the interface, the API and the database behind them.</td>
+  </tr>
+  <tr>
+    <td width="56"><img src="./assets/ship.svg" width="56" alt=""></td>
+    <td><strong>Ship</strong><br>Deployment is part of the work. A feature is done when it runs in production.</td>
+  </tr>
+  <tr>
+    <td width="56"><img src="./assets/harness.svg" width="56" alt=""></td>
+    <td><strong>Harness AI</strong><br>I make AI understand your business: the right context, the right tools, checks on its answers and a way to recover.</td>
+  </tr>
+</table>
 
-- 🔭 I’m currently working on **full-stack projects**  
-- 🌱 Always learning **new technologies** and improving my skills  
-- 💬 Ask me about **Laravel, Vue.js, React, Node.js, PHP, PostgreSQL**  
-- ⚡ Fun fact: I love to **mix creativity with code** to bring ideas to life!
+## Featured project
 
----
+<p>
+<a href="https://github.com/pauloemmanuel/local-tutor">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/local-tutor-dark-phone.svg">
+    <source media="(max-width: 600px)" srcset="./assets/local-tutor-light-phone.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/local-tutor-dark.svg">
+    <img src="./assets/local-tutor-light.svg" width="100%" alt="Local Tutor: speak English for work, with a tutor that never leaves your Mac. The student says: It depends of the client. The app corrects it to: depends on. The tutor answers: And what does the client need first?">
+  </picture>
+</a>
+</p>
 
-### 📊 Most Used Languages
+**Speak English for work, with a tutor that never leaves your Mac.** Local Tutor is a live voice call with an AI English teacher. It corrects you as you talk, works on your pronunciation and writes lessons from your own mistakes. It runs on Apple Silicon and, after the first download, works offline.
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pauloemmanuel&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
+The teacher is a small 4B model. The harness around it does the rest:
 
----
+- **Checked answers.** Lessons come back as JSON, and code checks them. If one fails, the model writes it again, with three tries in total.
+- **Short context, long memory.** A small graph links past mistakes, lessons and notes. Only the few facts related to the current sentence reach the model.
+- **A memory guard.** Before a model loads, the app measures free memory. If the model does not fit, it says so instead of slowing down the Mac.
+- **Pictures without an image model.** The teacher picks the people, objects and mood of a scene. Code checks the choice and draws it as SVG.
 
-### 📫 Let’s Connect
+**[See the code →](https://github.com/pauloemmanuel/local-tutor)**
 
-<div align="center">
-  <a href="mailto:pauloemmanuelferreira@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  <a href="https://www.linkedin.com/in/devpauloemmanuel/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-</div>
+<br>
 
----
+<sub>**Works with** &nbsp; JavaScript · React · Vue · Node.js · PHP · Laravel · PostgreSQL · Python · FastAPI · MLX · Tailwind · HTML · CSS</sub>
 
-<div align="center">
-  
-  ✨ **Those who carry their own light will never be left in the dark.** ✨
-  
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2196F3,100:4CAF50&height=150&section=footer"/>
-</div>
+<sub>*Those who carry their own light will never be left in the dark.*</sub>
